@@ -1,6 +1,6 @@
 # OpenQuote
  
-##Problem Statement  
+## Problem Statement  
  
 ### 1. Background
 
